@@ -37,21 +37,21 @@
 ## Билайн
 Вторым рассмотренным реализованным аналогичным цифровым ассистентом будет от компании Билайн в мобильном приложении.
 При переходе в чат нас не встречает приветственное сообщение, однако, если написать ему, то он ответит (рис. 6).  
- ![](https://github.com/lulu2kan/Megalul/blob/44dad09cf4ec70b9606cded6d9a7f1f0600adcf1/images/analog/6.jpg)  
+ ![](https://github.com/lulu2kan/Megalul/blob/3b29b96d3be0f763f0a861305b2d37d787b675c0/images/analog/6.jpg)  
 Рис. 6   Приветственное окно ассистента Билайн
  
 
 На заданный вопрос бот не всегда знает, как ответить, поэтому просит его переспросить, это кардинально отличается от первого рассмотренного варианта, поскольку тот предлагал варианты даже если они неправильные (рис. 7).  
- ![](https://github.com/lulu2kan/Megalul/blob/44dad09cf4ec70b9606cded6d9a7f1f0600adcf1/images/analog/7.jpg)  
+ ![](https://github.com/lulu2kan/Megalul/blob/3b29b96d3be0f763f0a861305b2d37d787b675c0/images/analog/7.jpg)  
 Рис. 7   Пример запросов пользователя
  
 
 Также помощника можно персонализировать с помощью выбора так называемого «аппера». Апперы – помощники, которые влияют на тариф, а также отображаются в окне помощника (рис. 8-9).  
-  ![](https://github.com/lulu2kan/Megalul/blob/44dad09cf4ec70b9606cded6d9a7f1f0600adcf1/images/analog/8.jpg)  
+  ![](https://github.com/lulu2kan/Megalul/blob/3b29b96d3be0f763f0a861305b2d37d787b675c0/images/analog/8.jpg)  
 Рис. 8    Персонализация ассистента
 
 
-  ![](https://github.com/lulu2kan/Megalul/blob/44dad09cf4ec70b9606cded6d9a7f1f0600adcf1/images/analog/9.jpg)  
+  ![](https://github.com/lulu2kan/Megalul/blob/3b29b96d3be0f763f0a861305b2d37d787b675c0/images/analog/9.jpg)  
 Рис. 9   Персонализация ассистента
 
 
